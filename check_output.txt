@@ -1,0 +1,10 @@
+rational upper bounds: derivative 0.781016180, image 0.117384362
+4x4 torus matchings 41025
+48 chessboard inequalities, crowded-block shortcut rejected
+R 3 energy/site 1.36654924
+R 4 energy/site 1.41037407
+R 6 energy/site 1.45417396
+R 8 energy/site 1.47607691
+R 10 energy/site 1.48921869
+R 12 energy/site 1.49797988
+all two-slice moves through width 8; unstaggered substitute rejected
